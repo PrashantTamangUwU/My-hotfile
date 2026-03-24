@@ -1,0 +1,71 @@
+[2026-03-24 08:57:34.322] [info]  (main)         Acquired the lock
+[2026-03-24 08:57:34.364] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2026-03-24 08:57:34.373] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2026-03-24 08:57:34.377] [info]  (main)         Reconnecting in 1s...
+[2026-03-24 08:57:34.390] [info]  (main)         Found 0 total games, 0 non-custom games
+[2026-03-24 08:57:34.391] [info]  (main)         No non-custom games found, skipping download sources check
+[2026-03-24 08:57:34.668] [info]  (main)         Starting download of redistributables to: /home/merlin/.config/hydralauncher/CommonRedist
+[2026-03-24 08:57:34.670] [info]  (main)         Checking for update
+[2026-03-24 08:57:34.671] [info]  (main)         Created CommonRedist directory
+[2026-03-24 08:57:34.671] [info]  (main)         Downloading dotNetFx40_Full_setup.exe...
+[2026-03-24 08:57:34.686] [info]  (main)         Generated new staging user ID: 9c93751d-8f35-5a49-bad5-254130913756
+[2026-03-24 08:57:36.305] [info]  (main)         Downloaded dotNetFx40_Full_setup.exe successfully
+[2026-03-24 08:57:36.305] [info]  (main)         Downloading directx_Jun2010_redist.exe...
+[2026-03-24 08:57:38.526] [info]  (main)         Update for version 3.9.4 is not available (latest version: 3.9.4, downgrade is disallowed).
+[2026-03-24 08:57:38.527] [info]  (main)         Check for updates result: [object Object]
+[2026-03-24 08:57:40.115] [info]  (main)         Checking for update
+[2026-03-24 08:57:41.587] [info]  (renderer)     Initializing Hydra Resources
+[2026-03-24 08:57:42.281] [info]  (main)         Released the lock
+[2026-03-24 08:57:42.281] [info]  (main)         Killing aria2 process
+[2026-03-24 08:59:53.574] [info]  (main)         Acquired the lock
+[2026-03-24 08:59:53.617] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2026-03-24 08:59:53.626] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2026-03-24 08:59:53.631] [info]  (main)         Reconnecting in 1s...
+[2026-03-24 08:59:53.646] [info]  (main)         Found 0 total games, 0 non-custom games
+[2026-03-24 08:59:53.646] [info]  (main)         No non-custom games found, skipping download sources check
+[2026-03-24 08:59:53.929] [info]  (main)         Starting download of redistributables to: /home/merlin/.config/hydralauncher/CommonRedist
+[2026-03-24 08:59:53.929] [info]  (main)         Skipping dotNetFx40_Full_setup.exe - already exists
+[2026-03-24 08:59:53.929] [info]  (main)         Downloading directx_Jun2010_redist.exe...
+[2026-03-24 08:59:53.930] [info]  (main)         Checking for update
+[2026-03-24 08:59:56.590] [info]  (main)         Checking for update (already in progress)
+[2026-03-24 08:59:56.918] [info]  (main)         Update for version 3.9.4 is not available (latest version: 3.9.4, downgrade is disallowed).
+[2026-03-24 08:59:56.918] [info]  (main)         Check for updates result: [object Object]
+[2026-03-24 08:59:56.918] [info]  (main)         Check for updates result: [object Object]
+[2026-03-24 08:59:57.188] [info]  (renderer)     Initializing Hydra Resources
+[2026-03-24 08:59:58.039] [info]  (main)         Hydra Decky plugin not installed
+[2026-03-24 08:59:58.804] [info]  (main)         Released the lock
+[2026-03-24 08:59:58.805] [info]  (main)         Killing aria2 process
+[2026-03-24 09:02:36.086] [info]  (main)         Acquired the lock
+[2026-03-24 09:02:36.124] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2026-03-24 09:02:36.131] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2026-03-24 09:02:36.133] [info]  (main)         Reconnecting in 1s...
+[2026-03-24 09:02:36.142] [info]  (main)         Found 0 total games, 0 non-custom games
+[2026-03-24 09:02:36.143] [info]  (main)         No non-custom games found, skipping download sources check
+[2026-03-24 09:02:36.412] [info]  (main)         Starting download of redistributables to: /home/merlin/.config/hydralauncher/CommonRedist
+[2026-03-24 09:02:36.412] [info]  (main)         Skipping dotNetFx40_Full_setup.exe - already exists
+[2026-03-24 09:02:36.412] [info]  (main)         Downloading directx_Jun2010_redist.exe...
+[2026-03-24 09:02:36.413] [info]  (main)         Checking for update
+[2026-03-24 09:02:39.233] [info]  (main)         Checking for update (already in progress)
+[2026-03-24 09:02:39.599] [info]  (renderer)     Initializing Hydra Resources
+[2026-03-24 09:02:39.627] [info]  (main)         Hydra Decky plugin not installed
+[2026-03-24 09:02:39.665] [info]  (main)         Update for version 3.9.4 is not available (latest version: 3.9.4, downgrade is disallowed).
+[2026-03-24 09:02:39.665] [info]  (main)         Check for updates result: [object Object]
+[2026-03-24 09:02:39.665] [info]  (main)         Check for updates result: [object Object]
+[2026-03-24 09:02:40.873] [info]  (renderer)     Work Wonders SDK initialized
+[2026-03-24 09:02:59.774] [info]  (main)         Downloaded directx_Jun2010_redist.exe successfully
+[2026-03-24 09:02:59.775] [info]  (main)         Downloading oalinst.exe...
+[2026-03-24 09:03:00.923] [info]  (main)         Downloaded oalinst.exe successfully
+[2026-03-24 09:03:00.923] [info]  (main)         Downloading install.bat...
+[2026-03-24 09:03:01.585] [info]  (main)         Downloaded install.bat successfully
+[2026-03-24 09:03:01.585] [info]  (main)         Downloading xnafx40_redist.msi...
+[2026-03-24 09:03:04.164] [info]  (main)         Downloaded xnafx40_redist.msi successfully
+[2026-03-24 09:03:04.164] [info]  (main)         Downloading VisualCppRedist_AIO_x86_x64.exe...
+[2026-03-24 09:03:12.134] [info]  (main)         Downloaded VisualCppRedist_AIO_x86_x64.exe successfully
+[2026-03-24 09:03:12.135] [info]  (main)         All redistributables downloaded
+[2026-03-24 09:07:08.950] [info]  (main)         Acquired the lock
+[2026-03-24 09:07:09.230] [info]  (main)         Checking for update
+[2026-03-24 09:07:09.407] [info]  (renderer)     Initializing Hydra Resources
+[2026-03-24 09:07:09.883] [info]  (renderer)     Work Wonders SDK initialized
+[2026-03-24 09:07:10.134] [info]  (main)         Hydra Decky plugin not installed
+[2026-03-24 09:07:11.526] [info]  (main)         Update for version 3.9.4 is not available (latest version: 3.9.4, downgrade is disallowed).
+[2026-03-24 09:07:11.526] [info]  (main)         Check for updates result: [object Object]

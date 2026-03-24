@@ -1,0 +1,3 @@
+# PSM Certificate Override Settings file
+# This is a generated file!  Do not edit.
+hdqwalls.com:443:	OID.2.16.840.1.101.3.4.2.1	69:A4:44:EA:34:0D:79:C8:80:67:88:56:21:EE:8A:E3:9A:6B:DC:F0:DE:E0:FE:8D:6E:65:61:7E:7E:B7:F0:95	

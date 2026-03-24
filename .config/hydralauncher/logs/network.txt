@@ -1,0 +1,427 @@
+[2026-03-24 08:57:40.100] [info]  (network)       ---- REQUEST -----
+[2026-03-24 08:57:40.101] [info]  (network)      get /decky/release {} {}
+[2026-03-24 08:57:40.104] [info]  (network)       ---- REQUEST -----
+[2026-03-24 08:57:40.104] [info]  (network)      get /catalogue/featured { language: 'en' } {}
+[2026-03-24 08:57:40.137] [info]  (network)       ---- REQUEST -----
+[2026-03-24 08:57:40.138] [info]  (network)      get /catalogue/hot { take: 12, skip: 0, downloadSourceIds: [] } {}
+[2026-03-24 08:59:56.583] [info]  (network)       ---- REQUEST -----
+[2026-03-24 08:59:56.584] [info]  (network)      get /decky/release {} {}
+[2026-03-24 08:59:56.586] [info]  (network)       ---- REQUEST -----
+[2026-03-24 08:59:56.587] [info]  (network)      get /catalogue/featured { language: 'en' } {}
+[2026-03-24 08:59:56.603] [info]  (network)       ---- REQUEST -----
+[2026-03-24 08:59:56.604] [info]  (network)      get /catalogue/hot { take: 12, skip: 0, downloadSourceIds: [] } {}
+[2026-03-24 08:59:58.038] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 08:59:58.039] [info]  (network)      200 get /decky/release {
+  version: '0.0.3',
+  downloadUrl: 'https://github.com/hydralauncher/decky-hydra-launcher/releases/download/0.0.3/Hydra.zip'
+}
+[2026-03-24 08:59:58.261] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 08:59:58.261] [info]  (network)      200 get /catalogue/featured [
+  {
+    shop: 'steam',
+    description: 'Sam – with companions by his side – sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected?',
+    title: 'DEATH STRANDING 2: ON THE BEACH',
+    objectId: '3280350',
+    libraryHeroImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/972e2623410ee0701001fb07373fef4ea94f7b31/library_hero.jpg',
+    logoImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/950fa3491c3888408595568c1cfaf31568223c38/logo_2x.png',
+    uri: '/game/steam/3280350?title=DEATH STRANDING 2: ON THE BEACH'
+  }
+]
+[2026-03-24 09:02:39.225] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:39.226] [info]  (network)      get /decky/release {} {}
+[2026-03-24 09:02:39.228] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:39.228] [info]  (network)      get /catalogue/featured { language: 'en' } {}
+[2026-03-24 09:02:39.244] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:39.245] [info]  (network)      get /catalogue/hot { take: 12, skip: 0, downloadSourceIds: [] } {}
+[2026-03-24 09:02:39.623] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:39.623] [info]  (network)      200 get /catalogue/featured [
+  {
+    shop: 'steam',
+    description: 'Sam – with companions by his side – sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected?',
+    title: 'DEATH STRANDING 2: ON THE BEACH',
+    objectId: '3280350',
+    libraryHeroImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/972e2623410ee0701001fb07373fef4ea94f7b31/library_hero.jpg',
+    logoImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/950fa3491c3888408595568c1cfaf31568223c38/logo_2x.png',
+    uri: '/game/steam/3280350?title=DEATH STRANDING 2: ON THE BEACH'
+  }
+]
+[2026-03-24 09:02:39.627] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:39.627] [info]  (network)      200 get /decky/release {
+  version: '0.0.3',
+  downloadUrl: 'https://github.com/hydralauncher/decky-hydra-launcher/releases/download/0.0.3/Hydra.zip'
+}
+[2026-03-24 09:02:39.858] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:39.858] [info]  (network)      200 get /catalogue/hot [
+  {
+    title: 'Resident Evil 4',
+    shop: 'steam',
+    objectId: '2050650',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Schedule I',
+    shop: 'steam',
+    objectId: '3164500',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'ELDEN RING',
+    shop: 'steam',
+    objectId: '1245620',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Slay the Spire 2',
+    shop: 'steam',
+    objectId: '2868840',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Cyberpunk 2077',
+    shop: 'steam',
+    objectId: '1091500',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'God of War Ragnarök',
+    shop: 'steam',
+    objectId: '2322010',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Marvel’s Spider-Man Remastered',
+    shop: 'steam',
+    objectId: '1817070',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Mewgenics',
+    shop: 'steam',
+    objectId: '686060',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Geometry Dash',
+    shop: 'steam',
+    objectId: '322170',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'The Last of Us™ Part II Remastered',
+    shop: 'steam',
+    objectId: '2531310',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Resident Evil 2',
+    shop: 'steam',
+    objectId: '883710',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: "Ghost of Tsushima DIRECTOR'S CUT",
+    shop: 'steam',
+    objectId: '2215430',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg',
+    downloadSources: []
+  }
+]
+[2026-03-24 09:02:45.018] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:45.018] [info]  (network)      get /games/steam/322170/stats null {}
+[2026-03-24 09:02:45.048] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:45.049] [info]  (network)      get /games/steam/1817070/stats null {}
+[2026-03-24 09:02:45.333] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:45.333] [info]  (network)      200 get /games/steam/322170/stats {
+  playerCount: 350,
+  downloadCount: 161109,
+  averageScore: 5,
+  reviewCount: 96
+}
+[2026-03-24 09:02:45.618] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:45.618] [info]  (network)      200 get /games/steam/1817070/stats {
+  playerCount: 483,
+  downloadCount: 511544,
+  averageScore: 5,
+  reviewCount: 186
+}
+[2026-03-24 09:02:48.428] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:48.429] [info]  (network)      get /catalogue/featured { language: 'en' } {}
+[2026-03-24 09:02:48.441] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:48.441] [info]  (network)      get /catalogue/hot { take: 12, skip: 0, downloadSourceIds: [] } {}
+[2026-03-24 09:02:48.635] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:48.636] [info]  (network)      200 get /catalogue/featured [
+  {
+    shop: 'steam',
+    description: 'Sam – with companions by his side – sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected?',
+    title: 'DEATH STRANDING 2: ON THE BEACH',
+    objectId: '3280350',
+    libraryHeroImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/972e2623410ee0701001fb07373fef4ea94f7b31/library_hero.jpg',
+    logoImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/950fa3491c3888408595568c1cfaf31568223c38/logo_2x.png',
+    uri: '/game/steam/3280350?title=DEATH STRANDING 2: ON THE BEACH'
+  }
+]
+[2026-03-24 09:02:48.638] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:48.638] [info]  (network)      200 get /catalogue/hot [
+  {
+    title: 'Resident Evil 4',
+    shop: 'steam',
+    objectId: '2050650',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Schedule I',
+    shop: 'steam',
+    objectId: '3164500',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'ELDEN RING',
+    shop: 'steam',
+    objectId: '1245620',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Slay the Spire 2',
+    shop: 'steam',
+    objectId: '2868840',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Cyberpunk 2077',
+    shop: 'steam',
+    objectId: '1091500',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'God of War Ragnarök',
+    shop: 'steam',
+    objectId: '2322010',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Marvel’s Spider-Man Remastered',
+    shop: 'steam',
+    objectId: '1817070',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Mewgenics',
+    shop: 'steam',
+    objectId: '686060',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Geometry Dash',
+    shop: 'steam',
+    objectId: '322170',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'The Last of Us™ Part II Remastered',
+    shop: 'steam',
+    objectId: '2531310',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Resident Evil 2',
+    shop: 'steam',
+    objectId: '883710',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: "Ghost of Tsushima DIRECTOR'S CUT",
+    shop: 'steam',
+    objectId: '2215430',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg',
+    downloadSources: []
+  }
+]
+[2026-03-24 09:02:51.155] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:51.156] [info]  (network)      get /features undefined {}
+[2026-03-24 09:02:51.157] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:51.157] [info]  (network)      get /features undefined {}
+[2026-03-24 09:02:51.161] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:51.162] [info]  (network)      get /games/steam/1817070/assets null {}
+[2026-03-24 09:02:51.180] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:51.180] [info]  (network)      get /games/steam/1817070/download-sources { take: 100, skip: 0, downloadSourceIds: [] } {}
+[2026-03-24 09:02:51.192] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:02:51.192] [info]  (network)      get /games/steam/1817070/assets null {}
+[2026-03-24 09:02:51.421] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:51.422] [info]  (network)      200 get /features [
+  'CHECK_DOWNLOAD_WRITE_PERMISSION',
+  'TORBOX',
+  'ALLDEBRID',
+  'PREMIUMIZE'
+]
+[2026-03-24 09:02:51.442] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:51.443] [info]  (network)      200 get /features [
+  'CHECK_DOWNLOAD_WRITE_PERMISSION',
+  'TORBOX',
+  'ALLDEBRID',
+  'PREMIUMIZE'
+]
+[2026-03-24 09:02:51.601] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:51.602] [info]  (network)      200 get /games/steam/1817070/assets {
+  objectId: '1817070',
+  shop: 'steam',
+  title: 'Marvel’s Spider-Man Remastered',
+  iconUrl: 'https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1817070/17c356390aee122b2bb73d3e11a4654ed8dd5927.ico',
+  libraryHeroImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/library_hero.jpg',
+  libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/library_600x900_2x.jpg',
+  logoImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/logo_2x.png',
+  shortUrl: 'https://hydra.la/game/ZjAw'
+}
+[2026-03-24 09:02:52.371] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:52.372] [info]  (network)      200 get /games/steam/1817070/download-sources []
+[2026-03-24 09:02:52.372] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:02:52.372] [info]  (network)      200 get /games/steam/1817070/assets {
+  objectId: '1817070',
+  shop: 'steam',
+  title: 'Marvel’s Spider-Man Remastered',
+  iconUrl: 'https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1817070/17c356390aee122b2bb73d3e11a4654ed8dd5927.ico',
+  libraryHeroImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/library_hero.jpg',
+  libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/library_600x900_2x.jpg',
+  logoImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/logo_2x.png',
+  shortUrl: 'https://hydra.la/game/ZjAw'
+}
+[2026-03-24 09:07:09.217] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:07:09.217] [info]  (network)      get /decky/release {} {}
+[2026-03-24 09:07:09.224] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:07:09.224] [info]  (network)      get /catalogue/featured { language: 'en' } {}
+[2026-03-24 09:07:09.277] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:07:09.277] [info]  (network)      get /catalogue/hot { take: 12, skip: 0, downloadSourceIds: [] } {}
+[2026-03-24 09:07:10.010] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:07:10.013] [info]  (network)      200 get /catalogue/featured [
+  {
+    shop: 'steam',
+    description: 'Sam – with companions by his side – sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected?',
+    title: 'DEATH STRANDING 2: ON THE BEACH',
+    objectId: '3280350',
+    libraryHeroImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/972e2623410ee0701001fb07373fef4ea94f7b31/library_hero.jpg',
+    logoImageUrl: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/950fa3491c3888408595568c1cfaf31568223c38/logo_2x.png',
+    uri: '/game/steam/3280350?title=DEATH STRANDING 2: ON THE BEACH'
+  }
+]
+[2026-03-24 09:07:10.132] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:07:10.133] [info]  (network)      200 get /decky/release {
+  version: '0.0.3',
+  downloadUrl: 'https://github.com/hydralauncher/decky-hydra-launcher/releases/download/0.0.3/Hydra.zip'
+}
+[2026-03-24 09:07:10.172] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:07:10.173] [info]  (network)      200 get /catalogue/hot [
+  {
+    title: 'Resident Evil 4',
+    shop: 'steam',
+    objectId: '2050650',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Schedule I',
+    shop: 'steam',
+    objectId: '3164500',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'ELDEN RING',
+    shop: 'steam',
+    objectId: '1245620',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Slay the Spire 2',
+    shop: 'steam',
+    objectId: '2868840',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Cyberpunk 2077',
+    shop: 'steam',
+    objectId: '1091500',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'God of War Ragnarök',
+    shop: 'steam',
+    objectId: '2322010',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Marvel’s Spider-Man Remastered',
+    shop: 'steam',
+    objectId: '1817070',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Mewgenics',
+    shop: 'steam',
+    objectId: '686060',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Geometry Dash',
+    shop: 'steam',
+    objectId: '322170',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'The Last of Us™ Part II Remastered',
+    shop: 'steam',
+    objectId: '2531310',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: 'Resident Evil 2',
+    shop: 'steam',
+    objectId: '883710',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg',
+    downloadSources: []
+  },
+  {
+    title: "Ghost of Tsushima DIRECTOR'S CUT",
+    shop: 'steam',
+    objectId: '2215430',
+    libraryImageUrl: 'https://shared.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg',
+    downloadSources: []
+  }
+]
+[2026-03-24 09:07:12.637] [info]  (network)       ---- REQUEST -----
+[2026-03-24 09:07:12.638] [info]  (network)      get /games/steam/1245620/stats null {}
+[2026-03-24 09:07:12.818] [info]  (network)       ---- RESPONSE -----
+[2026-03-24 09:07:12.819] [info]  (network)      200 get /games/steam/1245620/stats {
+  playerCount: 470,
+  downloadCount: 819137,
+  averageScore: 5,
+  reviewCount: 364
+}

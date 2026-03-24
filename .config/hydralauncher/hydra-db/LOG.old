@@ -1,0 +1,5 @@
+2026/03/24-09:02:35.416303 7fd210def6c0 Recovering log #6
+2026/03/24-09:02:35.416424 7fd210def6c0 Level-0 table #8: started
+2026/03/24-09:02:35.424152 7fd210def6c0 Level-0 table #8: 246 bytes OK
+2026/03/24-09:02:35.425866 7fd210def6c0 Delete type=0 #6
+2026/03/24-09:02:35.425897 7fd210def6c0 Delete type=3 #4

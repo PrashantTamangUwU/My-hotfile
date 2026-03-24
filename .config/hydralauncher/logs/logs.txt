@@ -1,0 +1,6 @@
+[2026-03-24 08:57:34.376] [warn]  (main)         WS disconnected due to auth-failed
+[2026-03-24 08:57:35.378] [warn]  (main)         WS disconnected due to auth-failed
+[2026-03-24 08:59:53.630] [warn]  (main)         WS disconnected due to auth-failed
+[2026-03-24 08:59:54.632] [warn]  (main)         WS disconnected due to auth-failed
+[2026-03-24 09:02:36.133] [warn]  (main)         WS disconnected due to auth-failed
+[2026-03-24 09:02:37.134] [warn]  (main)         WS disconnected due to auth-failed
